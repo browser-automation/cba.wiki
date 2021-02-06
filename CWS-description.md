@@ -1,10 +1,10 @@
-Extension for automating chromium browser, Create project -> Record -> Edit Automation -> Manage -> Play
-1. CBA gives ability to setup step-by-step code injections from Extensions popup interface.
-2. Recording user interactions while he navigates in web pages (filling the forms, clicking on buttons hiperlinks and smart mechanism for DOM element path calculation).
-3. Projects saving in browser's local storage.
+Extension for automating chromium browser: Create project -> Record -> Edit Automation -> Manage -> Play
+1. CBA gives ability to setup step-by-step code injections from the Extensions popup interface.
+2. Record user interactions while navigating web pages (filling forms, clicking buttons, hyperlinks and smart algorithms for DOM element path calculations).
+3. Save Projects in your browser's local storage.
 4. Step by step code injection.
-5. Ability of projects import and export.
-6. Ability of using of extensions ready functions.
-7. Abilioty using of Extension useful placeholders.
-8. Ability to write your own code that will have access to web page's DOM.
-9. And much much more...
+5. Import, export and share projects with collaborators.
+6. Extensions ready functions now available.
+7. Implement useful Extension placeholders.
+8. Write your own code to access the web page's DOM.
+9. And much much more... :)
