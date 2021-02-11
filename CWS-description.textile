@@ -7,7 +7,7 @@ Extension for automating chromium browser: Create project -> Record -> Edit Auto
 6. Extensions ready functions now available.
 7. Implement useful Extension placeholders.
 8. Write your own code to access the web page's DOM.
-9. And much much more... :)
+9. And much much more...
 
 Github: https://github.com/browser-automation/cba
 Issues and feature requests: https://github.com/browser-automation/cba/issues
