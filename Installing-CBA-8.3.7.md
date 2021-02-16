@@ -5,3 +5,5 @@ After release of `9.0.0` several users reported CBA being broken, that is most p
 - Ensure that the **Developer mode** checkbox in the top right-hand corner is checked.
 - Click **Load unpacked** button.
 - Locate and load unpacked folder.
+
+**Note:** It's recommended to restart the browser after installation.
